@@ -1,0 +1,1 @@
+# In terms of Data Structures and Algorithms (DSA), arrays play a crucial role. They provide efficient random access to elements, constant-time access to any element given its index, and contiguous memory allocation.
